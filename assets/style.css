@@ -44,3 +44,4 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 /* responsive */
 @media (max-width:900px){.hero{grid-template-columns:1fr;gap:32px;padding:40px 0}.hero h1{font-size:2.8rem}.grid{grid-template-columns:repeat(2,1fr)}.news{flex-direction:column;align-items:flex-start}}
 @media (max-width:560px){.nav a{margin-left:14px;font-size:.88rem}.brand span{display:none}.grid{grid-template-columns:1fr}.wrap{padding:0 18px}}
+.chan{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;padding:48px 30px;border-radius:16px;background:radial-gradient(circle at 50% 30%,#1b2030,var(--shade));border:1px solid var(--line);color:var(--ink);text-decoration:none;box-shadow:0 20px 60px rgba(0,0,0,.45)}.chan img{width:120px;height:120px;border-radius:50%}.chan strong{font-size:2rem;font-weight:500}.chan .eyebrow{margin:0}.chan:hover .btn{transform:translateY(-1px)}
